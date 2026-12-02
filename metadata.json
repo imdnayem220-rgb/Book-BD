@@ -1,0 +1,6 @@
+{
+  "name": "BookBD",
+  "description": "Everything You Want. One Booking App. All-in-One Booking Marketplace for Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
